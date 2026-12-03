@@ -29,16 +29,31 @@ void shift_left() {
     (void)shifted;
 }
 
+void integer_sqrt() {
+    int n = 50;
+    int root = 0;
+    while ((root + 1) * (root + 1) <= n) root += 1;
+    (void)root;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int silver_meadow();
-extern "C" void verdant_haven();
-extern "C" void mellow_crescent();
+extern "C" void clever_orbit();
+extern "C" void golden_fjord();
 
 int main() {
     gcd_triple();
     reverse_text();
     midpoint_value();
     shift_left();
-    verdant_haven();
-    mellow_crescent();
+    integer_sqrt();
+    max_of_two();
+    clever_orbit();
+    golden_fjord();
     return silver_meadow();
 }
